@@ -1,0 +1,5 @@
+pyTelegramBotAPI==4.29.1
+python-dotenv==1.0.1
+#если после установки возникает ошибка pyTelegramBotAPI, то доустановить telebot отдельно
+# telebot 
+requests==2.32.3
